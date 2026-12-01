@@ -14,7 +14,7 @@ I18N = json.loads((ROOT / "data/i18n.json").read_text(encoding="utf-8"))
 ESC = html.escape
 ARROW = '<span aria-hidden="true">↗</span>'
 ASSET_VERSION = "20261110-compact"  # portrait cache key
-STYLE_VERSION = "20261125-academic-ink"  # 共享样式与脚本缓存版本
+STYLE_VERSION = "20261201-academic-ink"  # 共享样式与脚本缓存版本
 
 
 def route(path="/", lang="en"):
@@ -101,6 +101,16 @@ def diagram(kind):
         shapes += f'<path d="M38 127 H232" stroke="{g2}" stroke-width="1.2"/><text x="135" y="145" text-anchor="middle" fill="{ink}" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6">PRETRAIN · REASON · ACT</text>'
     elif kind == "sparse":
         shapes = ''.join(f'<rect x="{44+i*24}" y="{25+j*24}" width="17" height="17" rx="2" fill="{(accent if (i, j) == (3, 2) else g3 if (i==j or i==0 or i==j-2) else g1)}"/>' for j in range(5) for i in range(7))
+    elif kind == "ssa":
+        shapes = f'<path d="M52 54 H218 M52 112 H218 M135 54 V112" stroke="{g2}" stroke-width="1.3" fill="none"/>'
+        shapes += ''.join(f'<rect x="{52+i*38}" y="44" width="24" height="20" rx="3" fill="{g2}"/>' for i in range(5))
+        shapes += ''.join(f'<rect x="{52+i*38}" y="102" width="24" height="20" rx="3" fill="{(g3 if i in (0,2,4) else g1)}"/>' for i in range(5))
+        shapes += f'<circle cx="135" cy="83" r="3" fill="{accent}"/>'
+    elif kind == "align":
+        bars = [(44, 56, 178, g1), (44, 82, 128, g3), (44, 108, 128, g2)]
+        shapes = f'<path d="M172 42 V134" stroke="{g2}" stroke-width="1.2" stroke-dasharray="3 3"/>'
+        shapes += ''.join(f'<rect x="{x}" y="{y}" width="{w}" height="16" rx="3" fill="{c}"/>' for x, y, w, c in bars)
+        shapes += f'<circle cx="172" cy="90" r="3" fill="{accent}"/>'
     else:
         shapes = f'<path d="M40 85 H238 M75 85 V42 H185 V85 M130 85 V128 H220 V85" stroke="{g2}" stroke-width="1.3" fill="none"/>'
         shapes += ''.join(f'<rect x="{x}" y="{y}" width="35" height="27" rx="4" fill="{c}"/>' for x, y, c in [(34,72,g1),(92,72,g2),(150,72,g3),(208,72,g1),(109,29,g2),(166,114,g3)])
