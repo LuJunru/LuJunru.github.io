@@ -1,5 +1,5 @@
 {
-  "description": "Junru Lu is a Foundation Model Researcher at Tencent YouTu Lab, working on foundation-model pre-training and architecture, efficient long-context modeling, and memory for long-horizon agents.",
+  "description": "Foundation Model Researcher at Tencent YouTu Lab. Pre-training and architecture for LLM/MLLM bases, long-context efficiency, and memory for long-horizon agents.",
   "email": "junru31415926@gmail.com",
   "github": "https://github.com/LuJunru",
   "huggingface": "https://huggingface.co/Junrulu",
@@ -40,10 +40,10 @@
       "name": "LightningMoBA",
       "area": "SPARSE ATTENTION CO-DESIGN",
       "area_zh": "稀疏注意力协同设计",
-      "summary_zh": "第二作者，负责总体设计与算法-系统协同优化，指导内核实现与验证。针对块稀疏注意力少算块却省不了时间的瓶颈，组合动态阈值路由、按 KV 块复用计算与流水线重叠，在五个模型上将完整生成提速 1.20–1.60 倍。",
+      "summary_zh": "第二作者，负责总体设计与算法-系统协同优化，指导内核实现与验证。针对块稀疏注意力少算块却省不了时间的瓶颈，组合动态阈值路由、按 KV 块复用计算与流水线重叠，在五个模型上将完整生成提速 1.20-1.60 倍。",
       "kind": "sparse",
       "venue": "Preprint",
-      "summary": "Second author. Led overall design and algorithm–system co-design, mentoring kernel implementation and validation. Dynamic threshold routing, KV-centric block reuse, and runtime pipelining accelerate end-to-end generation by 1.20–1.60× across five models.",
+      "summary": "Second author. Led overall design and algorithm-system co-design, mentoring kernel implementation and validation. Dynamic threshold routing, KV-centric block reuse, and runtime pipelining accelerate end-to-end generation by 1.20-1.60× across five models.",
       "url": "https://huggingface.co/papers/2611.26268"
     },
     {
@@ -53,7 +53,7 @@
       "summary_zh": "第二作者。在特征空间双向对齐全注意力与稀疏注意力输出，同步缓解全训稀疏推的分布失配以及纯稀疏训练梯度不完整的问题，在 128K 长文推理上实现约 2.06 倍加速。",
       "kind": "ssa",
       "venue": "ICML 2026",
-      "summary": "Second author. Bidirectional feature-space alignment of full and sparse attention outputs mitigates training–inference mismatch and incomplete gradient flow in sparse training, achieving ~2.06× long-context inference speedup at 128K.",
+      "summary": "Second author. Bidirectional feature-space alignment of full and sparse attention outputs mitigates training-inference mismatch and incomplete gradient flow in sparse training, achieving ~2.06× long-context inference speedup at 128K.",
       "url": "https://huggingface.co/papers/2511.20102"
     },
     {
@@ -82,11 +82,19 @@
       "name": "Youtu-VL-A4B-Base",
       "variant": "32B TOTAL · 4B ACTIVE · 256K",
       "variant_zh": "总参 32B · 激活 4B · 256K",
-      "summary": "Core contributor of Youtu-VL 2.0. Native multimodal MoE base pairing 3:1 KDA and Gated DSA with modality-split shared experts, modality-aware quantile balancing, and text-selective Engram memory. Pre-trained on 15.2T tokens to 256K, reaching 61.96 on text, 63.16 on multimodal, and 61.46 on long-context benchmarks.",
-      "summary_zh": "Youtu-VL 2.0 核心贡献者。32B 总参、4B 激活的原生多模态 MoE 基座，3:1 混合 KDA 与 Gated DSA，搭配分模态共享专家、分模态路由均衡与文本选通查表记忆。经 15.2T token 训至 256K，文本 61.96，多模态 63.16，长文 61.46。",
+      "summary": "Core contributor to Youtu-VL 2.0 / 32B-A4B-Base. Native multimodal MoE with 3:1 KDA and Gated DSA, 15.2T tokens to 256K. Text 61.96, multimodal 63.16, long-context 61.46. Open report and HF weights.",
+      "summary_zh": "Youtu-VL 2.0 / 32B-A4B-Base 核心贡献者。原生多模态 MoE，3:1 KDA 与 Gated DSA，15.2T token 训至 256K。文本 61.96，多模态 63.16，长文 61.46。技术报告与权重已开源。",
       "links": [
-        {"label": "Base weights", "label_zh": "基座权重", "url": "https://huggingface.co/tencent/Youtu-VL-A4B-Base"},
-        {"label": "Technical report", "label_zh": "技术报告", "url": "https://huggingface.co/papers/2611.40926"}
+        {
+          "label": "Base weights",
+          "label_zh": "基座权重",
+          "url": "https://huggingface.co/tencent/Youtu-VL-A4B-Base"
+        },
+        {
+          "label": "Technical report",
+          "label_zh": "技术报告",
+          "url": "https://huggingface.co/papers/2611.40926"
+        }
       ]
     },
     {
@@ -96,12 +104,36 @@
       "summary": "First author of Youtu-LLM. A 1.96B Dense MLA language model pre-trained from scratch with 128K context and a Commonsense, STEM, and Agent curriculum. Public releases include Base and Instruct weights, a GGUF branch, and code. Youtu-Tip provides an offline deployment option.",
       "summary_zh": "Youtu-LLM 第一作者。1.96B Dense MLA 语言模型，从零预训练，支持 128K 上下文与常识、STEM、Agent 分阶段训练。公开产物包括基座和指令版权重、GGUF 分支与代码，可通过 Youtu-Tip 离线部署。",
       "links": [
-        {"label": "Base weights", "label_zh": "基座权重", "url": "https://huggingface.co/tencent/Youtu-LLM-2B-Base"},
-        {"label": "Instruct weights", "label_zh": "指令版权重", "url": "https://huggingface.co/tencent/Youtu-LLM-2B"},
-        {"label": "GGUF branch", "label_zh": "GGUF 分支", "url": "https://huggingface.co/tencent/Youtu-LLM-2B/tree/GGUF"},
-        {"label": "Model code", "label_zh": "模型代码", "url": "https://github.com/TencentCloudADP/youtu-tip/tree/master/youtu-llm"},
-        {"label": "Offline deployment · Youtu-Tip", "label_zh": "离线部署 · Youtu-Tip", "url": "https://github.com/TencentCloudADP/youtu-tip"},
-        {"label": "Technical report", "label_zh": "技术报告", "url": "https://huggingface.co/papers/2512.24618"}
+        {
+          "label": "Base weights",
+          "label_zh": "基座权重",
+          "url": "https://huggingface.co/tencent/Youtu-LLM-2B-Base"
+        },
+        {
+          "label": "Instruct weights",
+          "label_zh": "指令版权重",
+          "url": "https://huggingface.co/tencent/Youtu-LLM-2B"
+        },
+        {
+          "label": "GGUF branch",
+          "label_zh": "GGUF 分支",
+          "url": "https://huggingface.co/tencent/Youtu-LLM-2B/tree/GGUF"
+        },
+        {
+          "label": "Model code",
+          "label_zh": "模型代码",
+          "url": "https://github.com/TencentCloudADP/youtu-tip/tree/master/youtu-llm"
+        },
+        {
+          "label": "Offline deployment · Youtu-Tip",
+          "label_zh": "离线部署 · Youtu-Tip",
+          "url": "https://github.com/TencentCloudADP/youtu-tip"
+        },
+        {
+          "label": "Technical report",
+          "label_zh": "技术报告",
+          "url": "https://huggingface.co/papers/2512.24618"
+        }
       ]
     },
     {
@@ -111,11 +143,31 @@
       "summary": "Co-author of Youtu-VL. Unified vision and language autoregressive supervision learns to predict both visual and text tokens. Instruct weights, GGUF, and official code are public, and the model powers Youtu-Tip's offline multimodal deployment.",
       "summary_zh": "Youtu-VL 合作作者。通过视觉与语言统一自回归监督，学习预测视觉与文本 token。已公开指令版权重、GGUF 和官方代码，也为 Youtu-Tip 的离线多模态部署提供模型支持。",
       "links": [
-        {"label": "Instruct weights", "label_zh": "指令版权重", "url": "https://huggingface.co/tencent/Youtu-VL-4B-Instruct"},
-        {"label": "GGUF", "label_zh": "GGUF", "url": "https://huggingface.co/tencent/Youtu-VL-4B-Instruct-GGUF"},
-        {"label": "Model code", "label_zh": "模型代码", "url": "https://github.com/TencentCloudADP/youtu-vl"},
-        {"label": "Offline deployment · Youtu-Tip", "label_zh": "离线部署 · Youtu-Tip", "url": "https://github.com/TencentCloudADP/youtu-tip"},
-        {"label": "Technical report", "label_zh": "技术报告", "url": "https://huggingface.co/papers/2601.19798"}
+        {
+          "label": "Instruct weights",
+          "label_zh": "指令版权重",
+          "url": "https://huggingface.co/tencent/Youtu-VL-4B-Instruct"
+        },
+        {
+          "label": "GGUF",
+          "label_zh": "GGUF",
+          "url": "https://huggingface.co/tencent/Youtu-VL-4B-Instruct-GGUF"
+        },
+        {
+          "label": "Model code",
+          "label_zh": "模型代码",
+          "url": "https://github.com/TencentCloudADP/youtu-vl"
+        },
+        {
+          "label": "Offline deployment · Youtu-Tip",
+          "label_zh": "离线部署 · Youtu-Tip",
+          "url": "https://github.com/TencentCloudADP/youtu-tip"
+        },
+        {
+          "label": "Technical report",
+          "label_zh": "技术报告",
+          "url": "https://huggingface.co/papers/2601.19798"
+        }
       ]
     },
     {
@@ -125,8 +177,16 @@
       "summary": "A team-released multimodal MoE base model with approximately 120B total and 7B active parameters. A pre-trained ViT is paired with a randomly initialized language model, followed by 4K, 32K, 128K and 256K context stages over 11.5T multimodal tokens.",
       "summary_zh": "团队公开的多模态 MoE 基座模型，总参数约 120B、激活参数约 7B。预训练视觉编码器连接随机初始化的语言模型，随后进行 4K、32K、128K 和 256K 多阶段训练，共使用 11.5T 多模态 token。",
       "links": [
-        {"label": "Base weights", "label_zh": "基座权重", "url": "https://huggingface.co/tencent/Youtu-LLM-A7B-Base"},
-        {"label": "Youtu collection", "label_zh": "优图模型合集", "url": "https://huggingface.co/collections/tencent/youtu"}
+        {
+          "label": "Base weights",
+          "label_zh": "基座权重",
+          "url": "https://huggingface.co/tencent/Youtu-LLM-A7B-Base"
+        },
+        {
+          "label": "Youtu collection",
+          "label_zh": "优图模型合集",
+          "url": "https://huggingface.co/collections/tencent/youtu"
+        }
       ]
     }
   ],
@@ -142,8 +202,8 @@
       "date": "2026-11-19",
       "label": "NOV 2026",
       "label_zh": "2026年11月",
-      "html_zh": "我们公开了<a href=\"https://huggingface.co/papers/2611.26268\" target=\"_blank\" rel=\"noopener noreferrer\">LightningMoBA</a>预印本与<a href=\"https://github.com/Tencent/LightningMoBA\" target=\"_blank\" rel=\"noopener noreferrer\">代码 ↗</a>。通过动态路由、KV中心执行与运行时流水线，在匹配Top-16保留预算下，五个检查点的完整生成回路加速1.20–1.60倍，平均RULER得分从74.42提高到75.28。",
-      "html": "We released the <a href=\"https://huggingface.co/papers/2611.26268\" target=\"_blank\" rel=\"noopener noreferrer\">LightningMoBA</a> preprint and <a href=\"https://github.com/Tencent/LightningMoBA\" target=\"_blank\" rel=\"noopener noreferrer\">code ↗</a>. Dynamic routing, KV-centric execution, and runtime pipelining accelerate complete generation loops by 1.20–1.60× across five checkpoints at matched Top-16 retention, with mean RULER score rising from 74.42 to 75.28."
+      "html_zh": "我们公开了<a href=\"https://huggingface.co/papers/2611.26268\" target=\"_blank\" rel=\"noopener noreferrer\">LightningMoBA</a>预印本与<a href=\"https://github.com/Tencent/LightningMoBA\" target=\"_blank\" rel=\"noopener noreferrer\">代码 ↗</a>。通过动态路由、KV中心执行与运行时流水线，在匹配Top-16保留预算下，五个检查点的完整生成回路加速1.20-1.60倍，平均RULER得分从74.42提高到75.28。",
+      "html": "We released the <a href=\"https://huggingface.co/papers/2611.26268\" target=\"_blank\" rel=\"noopener noreferrer\">LightningMoBA</a> preprint and <a href=\"https://github.com/Tencent/LightningMoBA\" target=\"_blank\" rel=\"noopener noreferrer\">code ↗</a>. Dynamic routing, KV-centric execution, and runtime pipelining accelerate complete generation loops by 1.20-1.60× across five checkpoints at matched Top-16 retention, with mean RULER score rising from 74.42 to 75.28."
     },
     {
       "date": "2026-11-04",
@@ -157,7 +217,7 @@
       "label": "OCT 2026",
       "label_zh": "2026年10月",
       "html_zh": "合作论文<a href=\"https://huggingface.co/papers/2610.26770\" target=\"_blank\" rel=\"noopener noreferrer\">《HarnessPro》</a>预印本已公开，目前仍在审稿。论文研究智能体执行框架如何兼顾任务表现与运行成本。<a href=\"https://github.com/pzs19/HarnessPro\" target=\"_blank\" rel=\"noopener noreferrer\">代码 ↗</a>",
-      "html": "Our co-authored paper <a href=\"https://huggingface.co/papers/2610.26770\" target=\"_blank\" rel=\"noopener noreferrer\">HarnessPro</a> is available as a preprint and remains under review. It studies the performance–cost trade-off in agent harnesses. <a href=\"https://github.com/pzs19/HarnessPro\" target=\"_blank\" rel=\"noopener noreferrer\">Code ↗</a>"
+      "html": "Our co-authored paper <a href=\"https://huggingface.co/papers/2610.26770\" target=\"_blank\" rel=\"noopener noreferrer\">HarnessPro</a> is available as a preprint and remains under review. It studies the performance-cost trade-off in agent harnesses. <a href=\"https://github.com/pzs19/HarnessPro\" target=\"_blank\" rel=\"noopener noreferrer\">Code ↗</a>"
     },
     {
       "date": "2026-08-28",

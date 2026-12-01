@@ -107,10 +107,10 @@ assert 'core member of youtu' in translations['en']['career_summary'].lower(), '
 assert '团队核心研发' in translations['zh']['career_summary'], '中文工作经历未说明团队核心研发定位'
 en_duties = translations['en']['career_responsibilities']
 zh_duties = translations['zh']['career_responsibilities']
-assert all(term in en_duties[1]['text'] for term in ('decisions', 'sparse-attention', 'native multimodal')), '英文架构职责未对齐定稿简历'
+assert all(term in en_duties[1]['text'] for term in ('decisions', 'sparse attention', 'native multimodal')), '英文架构职责未对齐当前简历'
 assert all(term in zh_duties[1]['text'] for term in ('决策', '稀疏注意力', '原生多模态')), '中文架构职责未对齐定稿简历'
-assert all(term in en_duties[2]['text'] for term in ('Contributed', 'FP8', 'co-designed', 'LightningMoBA')), '英文算子职责未对齐定稿简历'
-assert all(term in zh_duties[2]['text'] for term in ('参与研发', 'FP8', 'co-design', 'LightningMoBA')), '中文算子职责未对齐定稿简历'
+assert all(term in en_duties[2]['text'] for term in ('Contributed', 'routing', 'co-designed', 'LightningMoBA')), '英文算子职责未对齐当前简历'
+assert all(term in zh_duties[2]['text'] for term in ('参与', '路由', 'co-design', 'LightningMoBA')), '中文算子职责未对齐当前简历'
 assert all(term in en_duties[3]['text'] for term in ('downstream metrics', 'model health', 'training stability')), '英文缺少三维训练监控'
 assert all(term in zh_duties[3]['text'] for term in ('下游指标', '模型健康度', '训练稳定性')), '中文缺少三维训练监控'
 assert all(term in en_duties[4]['text'] for term in ('automated', 'long-context', 'agentic', 'benchmarks')), '英文评测职责未对齐定稿简历'
