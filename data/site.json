@@ -44,7 +44,7 @@
       "kind": "sparse",
       "venue": "Preprint",
       "summary": "Second author. Led overall design and algorithm–system co-design, mentoring kernel implementation and validation. Dynamic threshold routing, KV-centric block reuse, and runtime pipelining accelerate end-to-end generation by 1.20–1.60× across five models.",
-      "url": "https://arxiv.org/abs/2611.26268"
+      "url": "https://huggingface.co/papers/2611.26268"
     },
     {
       "name": "SSA",
@@ -54,7 +54,7 @@
       "kind": "ssa",
       "venue": "ICML 2026",
       "summary": "Second author. Bidirectional feature-space alignment of full and sparse attention outputs mitigates training–inference mismatch and incomplete gradient flow in sparse training, achieving ~2.06× long-context inference speedup at 128K.",
-      "url": "https://arxiv.org/abs/2511.20102"
+      "url": "https://huggingface.co/papers/2511.20102"
     },
     {
       "name": "ContextPilot",
@@ -64,7 +64,7 @@
       "kind": "memory",
       "venue": "EMNLP 2026",
       "summary": "Third author. Combines planning, long-term memory, and recoverable soft offloading with branch sampling at key actions, teaching agents when to keep, retrieve, or offload context. Lifts 8B 32K long-context average from 65.78 to 69.40.",
-      "url": "https://arxiv.org/abs/2608.28476"
+      "url": "https://huggingface.co/papers/2608.28476"
     },
     {
       "name": "SamPO",
@@ -101,7 +101,7 @@
         {"label": "GGUF branch", "label_zh": "GGUF 分支", "url": "https://huggingface.co/tencent/Youtu-LLM-2B/tree/GGUF"},
         {"label": "Model code", "label_zh": "模型代码", "url": "https://github.com/TencentCloudADP/youtu-tip/tree/master/youtu-llm"},
         {"label": "Offline deployment · Youtu-Tip", "label_zh": "离线部署 · Youtu-Tip", "url": "https://github.com/TencentCloudADP/youtu-tip"},
-        {"label": "Technical report", "label_zh": "技术报告", "url": "https://arxiv.org/abs/2512.24618"}
+        {"label": "Technical report", "label_zh": "技术报告", "url": "https://huggingface.co/papers/2512.24618"}
       ]
     },
     {
@@ -115,7 +115,7 @@
         {"label": "GGUF", "label_zh": "GGUF", "url": "https://huggingface.co/tencent/Youtu-VL-4B-Instruct-GGUF"},
         {"label": "Model code", "label_zh": "模型代码", "url": "https://github.com/TencentCloudADP/youtu-vl"},
         {"label": "Offline deployment · Youtu-Tip", "label_zh": "离线部署 · Youtu-Tip", "url": "https://github.com/TencentCloudADP/youtu-tip"},
-        {"label": "Technical report", "label_zh": "技术报告", "url": "https://arxiv.org/abs/2601.19798"}
+        {"label": "Technical report", "label_zh": "技术报告", "url": "https://huggingface.co/papers/2601.19798"}
       ]
     },
     {
@@ -163,8 +163,8 @@
       "date": "2026-08-28",
       "label": "AUG 2026",
       "label_zh": "2026年8月",
-      "html_zh": "<a href=\"https://arxiv.org/abs/2608.28476\" target=\"_blank\" rel=\"noopener noreferrer\">ContextPilot</a> 论文与代码已公开，论文被 EMNLP 2026 主会录用。<a href=\"https://github.com/Tencent/ContextPilot\" target=\"_blank\" rel=\"noopener noreferrer\">代码 ↗</a>",
-      "html": "<a href=\"https://arxiv.org/abs/2608.28476\" target=\"_blank\" rel=\"noopener noreferrer\">ContextPilot</a> is available, accepted to EMNLP 2026 Main. <a href=\"https://github.com/Tencent/ContextPilot\" target=\"_blank\" rel=\"noopener noreferrer\">Code ↗</a>"
+      "html_zh": "<a href=\"https://huggingface.co/papers/2608.28476\" target=\"_blank\" rel=\"noopener noreferrer\">ContextPilot</a> 论文与代码已公开，论文被 EMNLP 2026 主会录用。<a href=\"https://github.com/Tencent/ContextPilot\" target=\"_blank\" rel=\"noopener noreferrer\">代码 ↗</a>",
+      "html": "<a href=\"https://huggingface.co/papers/2608.28476\" target=\"_blank\" rel=\"noopener noreferrer\">ContextPilot</a> is available, accepted to EMNLP 2026 Main. <a href=\"https://github.com/Tencent/ContextPilot\" target=\"_blank\" rel=\"noopener noreferrer\">Code ↗</a>"
     },
     {
       "date": "2026-05-25",
@@ -177,15 +177,15 @@
       "date": "2026-01-27",
       "label": "JAN 2026",
       "label_zh": "2026年1月",
-      "html_zh": "<a href=\"https://arxiv.org/abs/2601.19798\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-VL</a> 技术报告已公开，采用统一的自回归目标学习预测视觉与语言 token。",
-      "html": "<a href=\"https://arxiv.org/abs/2601.19798\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-VL</a> introduces unified autoregressive supervision for visual and language tokens."
+      "html_zh": "<a href=\"https://huggingface.co/papers/2601.19798\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-VL</a> 技术报告已公开，采用统一的自回归目标学习预测视觉与语言 token。",
+      "html": "<a href=\"https://huggingface.co/papers/2601.19798\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-VL</a> introduces unified autoregressive supervision for visual and language tokens."
     },
     {
       "date": "2025-12-31",
       "label": "DEC 2025",
       "label_zh": "2025年12月",
-      "html_zh": "我们发布了<a href=\"https://arxiv.org/abs/2512.24618\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-LLM</a>，一个从零预训练的轻量语言模型。",
-      "html": "We released <a href=\"https://arxiv.org/abs/2512.24618\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-LLM</a>, a lightweight language model pre-trained from scratch."
+      "html_zh": "我们发布了<a href=\"https://huggingface.co/papers/2512.24618\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-LLM</a>，一个从零预训练的轻量语言模型。",
+      "html": "We released <a href=\"https://huggingface.co/papers/2512.24618\" target=\"_blank\" rel=\"noopener noreferrer\">Youtu-LLM</a>, a lightweight language model pre-trained from scratch."
     }
   ],
   "education": [
@@ -249,7 +249,7 @@
       "authors": "Yingqi Shi, Junru Lu, Yun Liu, Di Yin, Xing Sun",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2611.26268",
+        "paper": "https://huggingface.co/papers/2611.26268",
         "code": "https://github.com/Tencent/LightningMoBA"
       },
       "published_at": "2026-11-19"
@@ -263,7 +263,7 @@
       "authors": "Zhenyi Shen, Junru Lu, Wei Liu, Jiangnan Ye, Jiazheng Li, Di Yin, Xing Sun, Tameem Adel, Yali Du, Lin Gui, Yulan He",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2611.06976",
+        "paper": "https://huggingface.co/papers/2611.06976",
         "code": "https://github.com/zhenyi4/platour"
       },
       "published_at": "2026-11-04"
@@ -277,7 +277,7 @@
       "authors": "Zhuoshi Pan, ZhiYuan Feng, Yukuo Cen, Honglin Lin, Junru Lu, Zhongxia Chen, Shuo Yang, H. Vicky Zhao, Jie Tang",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2610.26770",
+        "paper": "https://huggingface.co/papers/2610.26770",
         "code": "https://github.com/pzs19/HarnessPro"
       },
       "published_at": "2026-10-19"
@@ -291,7 +291,7 @@
       "authors": "Jiazheng Li, Yawei Li, Junru Lu, Zhenyi Shen, Di Yin, Lin Gui, Xing Sun, David Rügamer, Xinpeng Wang, Yulan He",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2610.16354",
+        "paper": "https://huggingface.co/papers/2610.16354",
         "code": "https://github.com/lijiazheng99/VRSD"
       },
       "published_at": "2026-10-12"
@@ -305,7 +305,7 @@
       "authors": "Zhuoshi Pan, Junru Lu, Yan Qian, H. Vicky Zhao, Di Yin, Xing Sun",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2608.28478",
+        "paper": "https://huggingface.co/papers/2608.28478",
         "code": "https://github.com/Tencent/ElephantBench",
         "data": "https://huggingface.co/datasets/tencent/ElephantBench"
       },
@@ -319,7 +319,7 @@
       "authors": "Zhuoshi Pan, Qizhi Pei, Junru Lu, Honglin Lin, H. Vicky Zhao, Di Yin, Xing Sun",
       "venue": "EMNLP 2026 · Main",
       "links": {
-        "paper": "https://arxiv.org/abs/2608.28476",
+        "paper": "https://huggingface.co/papers/2608.28476",
         "code": "https://github.com/Tencent/ContextPilot",
         "model": "https://huggingface.co/tencent/ContextPilot-8B"
       },
@@ -334,7 +334,7 @@
       "authors": "Siyu An, Junru Lu, Junnan Dong, et al.",
       "venue": "EMNLP 2026",
       "links": {
-        "paper": "https://arxiv.org/abs/2605.25343",
+        "paper": "https://huggingface.co/papers/2605.25343",
         "project": "https://nmm-roadmap.github.io/",
         "resources": "https://github.com/NMM-Roadmap/Awesome-NMM-List"
       },
@@ -350,7 +350,7 @@
       "authors": "Yixuan Yang, Zhen Luo, Wanshui Gan, Jinkun Hao, Junru Lu, Jinghao Yan, Zhaoyang Lyu, Xudong Xu",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2605.18451",
+        "paper": "https://huggingface.co/papers/2605.18451",
         "code": "https://github.com/YxuanAr/Code-as-Room"
       },
       "published_at": "2026-05-18"
@@ -363,7 +363,7 @@
       "authors": "Zhixiang Wei, Yi Li, Zhehan Kan, et al. (including Junru Lu)",
       "venue": "Technical report",
       "links": {
-        "paper": "https://arxiv.org/abs/2601.19798",
+        "paper": "https://huggingface.co/papers/2601.19798",
         "code": "https://github.com/TencentCloudADP/youtu-vl",
         "model": "https://huggingface.co/tencent/Youtu-VL-4B-Instruct"
       },
@@ -378,7 +378,7 @@
       "authors": "Zhenyi Shen, Junru Lu, Lin Gui, Jiazheng Li, Yulan He, Di Yin, Xing Sun",
       "venue": "ICML 2026",
       "links": {
-        "paper": "https://arxiv.org/abs/2511.20102",
+        "paper": "https://huggingface.co/papers/2511.20102",
         "code": "https://github.com/zhenyi4/ssa"
       },
       "arxiv_id": "2511.20102",
@@ -392,7 +392,7 @@
       "authors": "Junru Lu, Jiarui Qin, Lingfeng Qiao, et al.",
       "venue": "Technical report",
       "links": {
-        "paper": "https://arxiv.org/abs/2512.24618",
+        "paper": "https://huggingface.co/papers/2512.24618",
         "code": "https://github.com/TencentCloudADP/youtu-tip/tree/master/youtu-llm",
         "model": "https://huggingface.co/tencent/Youtu-LLM-2B"
       },
@@ -407,7 +407,7 @@
       "authors": "Yixuan Yang, Zhen Luo, Tongsheng Ding, Junru Lu, Mingqi Gao, Jinyu Yang, Victor Sanchez, Feng Zheng",
       "venue": "NeurIPS 2025",
       "links": {
-        "paper": "https://arxiv.org/abs/2506.07570",
+        "paper": "https://huggingface.co/papers/2506.07570",
         "project": "https://polysummit.github.io/optiscene.github.io/",
         "code": "https://github.com/PolySummit/OptiScene",
         "data": "https://huggingface.co/datasets/B3rrYang/3D-SynthPlace_indoor_scenes_dataset"
@@ -466,7 +466,7 @@
       "authors": "Yixuan Yang, Junru Lu, Zixiang Zhao, Zhen Luo, James J.Q. Yu, Victor Sanchez, Feng Zheng",
       "venue": "IROS 2025",
       "links": {
-        "paper": "https://arxiv.org/abs/2406.03866"
+        "paper": "https://huggingface.co/papers/2406.03866"
       },
       "published_at": "2024-06-06"
     },
@@ -509,7 +509,7 @@
       "authors": "Shujuan Zhao, Lingfeng Qiao, Kangyang Luo, Qian-Wen Zhang, Junru Lu, Di Yin",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2408.02302"
+        "paper": "https://huggingface.co/papers/2408.02302"
       },
       "published_at": "2024-08-05"
     },
@@ -537,7 +537,7 @@
       "authors": "Siyu An, Qin Li, Junru Lu, Di Yin, Xing Sun",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2406.06379",
+        "paper": "https://huggingface.co/papers/2406.06379",
         "demo": "https://www.youtube.com/watch?v=sk8L9_Wv7J4"
       },
       "published_at": "2024-06-10"
@@ -550,7 +550,7 @@
       "authors": "Junru Lu, Siyu An, Mingbao Lin, Gabriele Pergola, Yulan He, Di Yin, Xing Sun, Yunsheng Wu",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2308.08239",
+        "paper": "https://huggingface.co/papers/2308.08239",
         "code": "https://github.com/LuJunru/MemoChat",
         "data": "https://huggingface.co/datasets/Junrulu/MemoChat_Instructions",
         "model": "https://huggingface.co/Junrulu/MemoChat-Vicuna-7B"
@@ -567,7 +567,7 @@
       "authors": "Junru Lu, Gabriele Pergola, Lin Gui, Yulan He",
       "venue": "Preprint",
       "links": {
-        "paper": "https://arxiv.org/abs/2305.04522",
+        "paper": "https://huggingface.co/papers/2305.04522",
         "code": "https://github.com/LuJunru/EventQAviaPR"
       },
       "published_at": "2023-05-08"

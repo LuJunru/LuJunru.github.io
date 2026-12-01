@@ -15,6 +15,7 @@ ESC = html.escape
 ARROW = '<span aria-hidden="true">↗</span>'
 ASSET_VERSION = "20261110-compact"  # portrait cache key
 STYLE_VERSION = "20261201-academic-ink"  # 共享样式与脚本缓存版本
+ARXIV_ABS = re.compile(r"^https?://(?:www\.)?arxiv\.org/abs/(\d{4}\.\d{4,5})(?:v\d+)?/?$", re.I)
 
 
 def route(path="/", lang="en"):
@@ -25,7 +26,18 @@ def localized(item, key, lang):
     return item.get(key + "_zh", item.get(key, "")) if lang == "zh" else item.get(key, "")
 
 
+def prefer_hf_paper(url):
+    """Paper jumps prefer huggingface.co/papers/<id>, then arxiv.org/abs/<id>."""
+    if not url:
+        return url
+    m = ARXIV_ABS.match(url.strip())
+    if m:
+        return f"https://huggingface.co/papers/{m.group(1)}"
+    return url
+
+
 def link(url, label, cls=""):
+    url = prefer_hf_paper(url)
     attrs = ' target="_blank" rel="noopener noreferrer"' if url.startswith("https:") else ""
     return f'<a class="{cls}" href="{ESC(url, quote=True)}"{attrs}>{label}</a>'
 
@@ -153,7 +165,16 @@ def homepage(lang="en"):
 <div class="feature-body"><div class="feature-eyebrow"><span>0{i} / {ESC(localized(f, 'area', lang))}</span><span>{ESC(text['venues'].get(f['venue'], f['venue']))}</span></div><h3>{ESC(f['name'])}</h3><p>{ESC(localized(f, 'summary', lang))}</p>
 {link(f['url'], text['explore'] + ' ' + ARROW, 'feature-link')}</div></article>'''
     pubs = ''.join(publication(p, lang) for p in DATA['publications'])
-    news = ''.join(f'<li><time datetime="{n["date"]}">{ESC(localized(n, "label", lang))}</time><p>{localized(n, "html", lang)}</p></li>' for n in DATA['news'])
+    def rewrite_html_papers(s):
+        return re.sub(
+            r'https?://(?:www\.)?arxiv\.org/abs/(\d{4}\.\d{4,5})(?:v\d+)?/?',
+            r'https://huggingface.co/papers/\1',
+            s,
+        )
+    news = ''.join(
+        f'<li><time datetime="{n["date"]}">{ESC(localized(n, "label", lang))}</time><p>{rewrite_html_papers(localized(n, "html", lang))}</p></li>'
+        for n in DATA['news']
+    )
     education = ''.join(f'<li><div><h3>{ESC(localized(e, "institution", lang))}</h3><p>{ESC(localized(e, "degree", lang))}</p>{"<small>"+localized(e,"advisor",lang)+"</small>" if e.get("advisor") else ""}</div><span>{ESC(e["dates"])}</span></li>' for e in DATA['education'])
     filters = ''.join(f'<button type="button" class="filter-button" data-filter="{k}" aria-pressed="false">{ESC(v)}</button>' for k,v in text['topics'].items())
     responsibilities = ''.join(f'<li><strong>{ESC(item["label"])}</strong><span>{ESC(item["text"])}</span></li>' for item in text['career_highlights'])

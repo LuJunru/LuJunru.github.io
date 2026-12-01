@@ -64,6 +64,14 @@ assert all('Junru Lu' in p['authors'] for p in publications), 'Missing author at
 assert all(p['topic'] in site['topics'] for p in publications), 'Unknown topic'
 assert all(p.get('links', {}).get('paper', '').startswith('https://') for p in publications), 'Missing publication URL'
 assert all(re.fullmatch(r'\d{4}\.\d{4,5}', p['arxiv_id']) for p in publications), 'Invalid arXiv identifier'
+for p in publications:
+    paper_url = p.get('links', {}).get('paper', '')
+    if re.search(r'arxiv\.org/abs/', paper_url):
+        raise AssertionError(f'论文链接应优先 huggingface.co/papers/：{p["id"]} -> {paper_url}')
+    if paper_url.startswith('https://huggingface.co/papers/'):
+        assert paper_url.rstrip('/').endswith(p['arxiv_id']), f'HF papers 编号与 arxiv_id 不一致：{p["id"]}'
+assert all(not re.search(r'arxiv\.org/abs/', item['url']) for item in site.get('featured', [])), '代表性工作论文链接仍指向 arXiv abs'
+assert all(not re.search(r'arxiv\.org/abs/', item['url']) for model in site['open_models'] for item in model['links']), '模型卡论文链接仍指向 arXiv abs'
 youtu_vl2 = next(p for p in publications if p['id'] == 'youtu-vl-2')
 assert youtu_vl2['arxiv_id'] == '2611.40926' and youtu_vl2['venue'] == 'Technical report', 'Youtu-VL 2.0 论文标识或类型错误'
 assert youtu_vl2['links']['paper'] == 'https://huggingface.co/papers/2611.40926', 'Youtu-VL 2.0 技术报告链接缺失'
