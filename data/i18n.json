@@ -146,10 +146,9 @@
     "back_research": "Back to research",
     "browse_notes": "Browse notes",
     "topics": {
-      "foundation": "Foundation models",
-      "efficient": "Efficient attention",
-      "agents": "Agents & alignment",
-      "other": "Other research"
+      "llm": "LLM",
+      "mllm": "MLLM",
+      "agent": "Agent"
     },
     "link_labels": {
       "paper": "Paper",
@@ -317,10 +316,9 @@
     "back_research": "返回研究主页",
     "browse_notes": "浏览笔记",
     "topics": {
-      "foundation": "基础模型",
-      "efficient": "高效注意力",
-      "agents": "智能体与对齐",
-      "other": "其他研究"
+      "llm": "LLM",
+      "mllm": "MLLM",
+      "agent": "Agent"
     },
     "link_labels": {
       "paper": "论文",
