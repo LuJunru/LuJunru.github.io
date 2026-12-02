@@ -37,8 +37,8 @@
   "featured": [
     {
       "name": "LightningMoBA",
-      "area": "SPARSE ATTENTION CO-DESIGN",
-      "area_zh": "稀疏注意力协同设计",
+      "area": "SPARSE ATTENTION",
+      "area_zh": "稀疏注意力",
       "summary_zh": "第二作者，负责总体设计与算法-系统协同优化，指导内核实现与验证。针对块稀疏注意力少算块却省不了时间的瓶颈，组合动态阈值路由、按 KV 块复用计算与流水线重叠，在五个模型上将完整生成提速 1.20-1.60 倍。",
       "kind": "sparse",
       "venue": "Preprint",
@@ -58,7 +58,7 @@
     {
       "name": "ContextPilot",
       "area": "AGENT MEMORY",
-      "area_zh": "智能体上下文管理",
+      "area_zh": "智能体记忆",
       "summary_zh": "第三作者。在规划、长期记忆与可恢复软卸载基础上，对关键动作做分支采样训练，让模型学会何时保留、检索或卸载上下文。8B 模型在 32K 窗口内四项长文任务均分从 65.78 提高到 69.40。",
       "kind": "memory",
       "venue": "EMNLP 2026",

@@ -14,7 +14,7 @@ I18N = json.loads((ROOT / "data/i18n.json").read_text(encoding="utf-8"))
 ESC = html.escape
 ARROW = '<span aria-hidden="true">↗</span>'
 ASSET_VERSION = "20261110-compact"  # portrait cache key
-STYLE_VERSION = "20261201-academic-ink"  # 共享样式与脚本缓存版本
+STYLE_VERSION = "20261202-card-baseline"  # 共享样式与脚本缓存版本
 ARXIV_ABS = re.compile(r"^https?://(?:www\.)?arxiv\.org/abs/(\d{4}\.\d{4,5})(?:v\d+)?/?$", re.I)
 
 
@@ -185,7 +185,7 @@ def homepage(lang="en"):
 <h1 id="hero-title">{text['name']}<span class="chinese-name" lang="{'en' if lang == 'zh' else 'zh-CN'}">{text['secondary_name']}</span></h1><p class="hero-role">{text['role']}</p>
 <p class="hero-lead">{text['hero_lead']}</p><p class="hero-bio">{text['hero_bio']}</p>
 <div class="social-links">{socials}</div><div class="hero-cv"><span>{text['cv_label']}</span><a href="/pdf/En_resume.pdf">English {ARROW}</a><span class="cv-separator">/</span><a href="/pdf/Zh_resume.pdf" lang="zh-CN">中文 {ARROW}</a></div></div>
-<figure class="portrait-block"><div class="portrait-frame"><img src="/assets/portrait.jpg?v={ASSET_VERSION}" width="420" height="560" alt="{text['portrait_alt']}" fetchpriority="high"></div><figcaption>{text['name']} <span>{text['secondary_name']}</span><span class="portrait-rule"></span>{text['portrait_caption']}</figcaption></figure></section>
+<figure class="portrait-block"><div class="portrait-frame"><img src="/assets/portrait.jpg?v={ASSET_VERSION}" width="420" height="560" alt="{text['portrait_alt']}" fetchpriority="high"></div><figcaption><span class="portrait-name">{text['name']} <span class="portrait-sub">{text['secondary_name']}</span></span><span class="portrait-role">{text['portrait_caption']}</span></figcaption></figure></section>
 <section id="research" class="research-section"><div class="section-heading"><div><p class="eyebrow">{text['research_eyebrow']}</p><h2>{text['selected_work']}</h2></div><p>{text['research_caption']}</p></div><div class="feature-grid">{cards}</div></section>
 {model_cards(lang)}
 <section class="updates-section"><div class="section-heading compact"><h2>{text['recent_updates']}</h2><span class="section-note">{text['public_releases']}</span></div><ul class="news-list">{news}</ul></section>
